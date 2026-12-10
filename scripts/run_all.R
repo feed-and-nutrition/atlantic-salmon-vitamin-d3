@@ -1,4 +1,4 @@
-# Rebuild all tables and figures, then copy the figure PNGs into manuscript/v11 (fig_dir in 00_config.R).
+# Rebuild all tables and figures, then copy the figure PNGs into fig_dir (00_config.R).
 # Run from the project root or scripts/:  Rscript scripts/run_all.R
 # A step that fails (for example 00_1 without the 15-tissue txi) is reported and skipped.
 
@@ -46,6 +46,9 @@ to_copy <- names(figures)[is.na(made_by) | made_by %in% ok_steps]
 dir.create(fig_dir, showWarnings = FALSE, recursive = TRUE)
 copied <- set_names(map_lgl(to_copy, ~ file.copy(file.path(proj_dir, figures[[.x]]),
                                                   file.path(fig_dir, paste0(.x, ".png")), overwrite = TRUE)), to_copy)
+# Main figures also as TIFF for the journal (Fig1.tif to Fig4.tif)
+walk(intersect(names(copied)[copied], paste0("fig", 1:4)),
+     ~ png_to_tiff(file.path(fig_dir, paste0(.x, ".png")), file.path(fig_dir, sub("fig", "Fig", paste0(.x, ".tif")))))
 
 message("\nSteps:")
 walk2(steps, status, ~ message(sprintf("  %-34s %s", .x, .y)))

@@ -9,7 +9,7 @@
 # Needs python3 for the Excel file, and internet access on the first run.
 # Input:  salmon_quant/samples_all.tsv, salmon_quant/<study>/samples.tsv, vd3_genes/tpm_vd3_genes_studies.tsv (05_2),
 #         vd3_genes/studies/atlas_agreement.tsv (05_5)
-# Output: vd3_genes/studies/{study_table,sample_runs}.tsv, manuscript/v11/Table S8.xlsx
+# Output: vd3_genes/studies/{study_table,sample_runs}.tsv, <fig_dir>/Table S8.xlsx
 
 source(if (file.exists("00_config.R")) "00_config.R" else "scripts/00_config.R")
 

@@ -10,7 +10,7 @@
 # Input:  salmon_quant/samples_all.tsv (05_2), salmon_quant/<study>/{tpm_gene,counts_gene}.tsv.gz,
 #         vd3_genes/tpm_vd3_genes.tsv (gene IDs), vd3_genes/cyp27b1_search/loci.tsv (07_5),
 #         msa/cyp27a1/cyp27a1_accessions.tsv (names of the cyp27a2/a3-like genes)
-# Output: vd3_genes/studies/kidney_cyp27b1.tsv, manuscript/v11/Table S10.xlsx
+# Output: vd3_genes/studies/kidney_cyp27b1.tsv, <fig_dir>/Table S10.xlsx
 
 source(if (file.exists("00_config.R")) "00_config.R" else "scripts/00_config.R")
 

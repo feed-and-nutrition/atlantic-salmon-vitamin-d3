@@ -4,7 +4,7 @@
 #   VD3_TXI_DIR  directory holding txi_gene.rds of the atlas from tximport (only 00_1, and only without
 #                salmon_quant/PRJNA72713/tpm_gene.tsv.gz from 05_1)
 #   VD3_FIG_DIR  where run_all.R copies the figures and the scripts write the supplementary tables
-#                (default: manuscript/v11)
+#                (default: manuscript/v12_marine_biotechnology)
 # Scripts start with:
 #   source(if (file.exists("00_config.R")) "00_config.R" else "scripts/00_config.R")
 
@@ -36,7 +36,7 @@ msa_dir   <- file.path(proj_dir, "msa")
 hk_dir    <- file.path(proj_dir, "hk_genes")
 vd3_dir   <- file.path(proj_dir, "vd3_genes")
 quant_dir <- file.path(proj_dir, "salmon_quant", "PRJNA72713")
-fig_dir   <- Sys.getenv("VD3_FIG_DIR", unset = file.path(proj_dir, "manuscript", "v11"))  # current manuscript version
+fig_dir   <- Sys.getenv("VD3_FIG_DIR", unset = file.path(proj_dir, "manuscript", "v12_marine_biotechnology"))  # current manuscript version
 txi_dir   <- Sys.getenv("VD3_TXI_DIR", unset = NA)
 dir.create(fig_dir, showWarnings = FALSE, recursive = TRUE)
 
@@ -218,4 +218,17 @@ save_fig <- function(plot, path_no_ext, width, height) {
   ggsave2(paste0(path_no_ext, ".png"), plot = plot, width = width, height = height,
           units = "mm", dpi = 600, bg = "white", device = ragg::agg_png)
   message("Saved ", path_no_ext, ".{svg,png}")
+}
+
+# Journal copy of a figure PNG as RGB TIFF (LZW) with the same pixels. The resolution is set so the figure is at
+# most max_width mm wide (Springer: 174 mm), and never below 600 dpi (combination art).
+png_to_tiff <- function(png_file, tiff_file, max_width = 174) {
+  img <- png::readPNG(png_file)[, , 1:3]
+  dpi <- max(600, ncol(img) / (max_width / 25.4))
+  ragg::agg_tiff(tiff_file, width = ncol(img), height = nrow(img), units = "px", res = dpi,
+                 compression = "lzw", background = "white")
+  grid::grid.raster(img, interpolate = FALSE)
+  invisible(dev.off())
+  message(sprintf("Saved %s (%.0f x %.0f mm at %.0f dpi)", basename(tiff_file), ncol(img) / dpi * 25.4,
+                  nrow(img) / dpi * 25.4, dpi))
 }

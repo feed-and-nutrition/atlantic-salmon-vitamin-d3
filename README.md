@@ -29,7 +29,7 @@ Rscript scripts/run_all.R
 
 `run_all.R` runs each step in turn and prints a summary at the end. Steps that need the genome-wide expression
 tables (see [What needs the large data](#what-needs-the-large-data)) are reported as failed and skipped, and the
-others still run. Figures and Supplementary Tables (Excel files) are written to `manuscript/v11/`.
+others still run. Figures and Supplementary Tables (Excel files) are written to `manuscript/v12_marine_biotechnology/`.
 
 To write them somewhere else:
 
@@ -44,7 +44,7 @@ VD3_FIG_DIR=results Rscript scripts/run_all.R
 R 4.6.1 was used. Install the packages once:
 
 ```r
-install.packages(c("tidyverse", "cowplot", "patchwork", "systemfonts", "ragg", "ggrepel", "pheatmap", "ape",
+install.packages(c("tidyverse", "cowplot", "patchwork", "systemfonts", "ragg", "png", "ggrepel", "pheatmap", "ape",
                    "xml2", "jsonlite", "BiocManager"))
 BiocManager::install(c("ggtree", "Biostrings"))
 ```
@@ -116,6 +116,9 @@ expression tables (`*.tsv.gz`) and downloaded genomes and BLAST databases (`anno
 | Table S11 | `05_8_related_genes.R` | needs the large data |
 
 Tables S1, S2 and S4 were compiled by hand from the gene search and are provided with the manuscript.
+`07_7_keyword_count.R` repeats the description search with the keywords of Table S1 on the RS_2025_05 feature
+table (downloaded by `07_1`) and counts the hits given in the Discussion and the Supplementary Methods
+(`vd3_genes/annotation_check/keyword_search.tsv`). It is not in `run_all.R`.
 
 Seven scripts are not part of `run_all.R`, because they download large files to `annotation/` and can take an hour
 or more: `06_2_paralog_simulation.R`, `06_3_pike_expression.R` (about 9 GB of pike reads), `07_1_annotation_check.R`,
@@ -168,7 +171,7 @@ environment variables change the locations:
 | Variable | Meaning | Default |
 |---|---|---|
 | `VD3_ROOT` | repository root | the working directory |
-| `VD3_FIG_DIR` | where figures and Supplementary Tables are written | `manuscript/v11` |
+| `VD3_FIG_DIR` | where figures and Supplementary Tables are written | `manuscript/v12_marine_biotechnology` |
 | `VD3_TXI_DIR` | directory with the atlas `txi_gene.rds` (used by 00_1 only when `tpm_gene.tsv.gz` is missing) | not set |
 | `VD3_MAPPED_DIR` | directory that holds the study directories (used by 05_1 only) | the working directory |
 

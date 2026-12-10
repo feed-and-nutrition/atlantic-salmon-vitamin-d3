@@ -5,7 +5,7 @@
 # atlas log2(TPM + 1) of Figure 3.
 # The salmon outline is traced from a public-domain USFWS drawing by 09_0.
 # Input:  vd3_genes/tpm_vd3_genes.tsv (00_1), d3pathway/salmon_outline.tsv (09_0)
-# Output: d3pathway/graphical_abstract.{svg,png}, manuscript/v11/graphical_abstract.tiff (600 dpi, LZW)
+# Output: d3pathway/graphical_abstract.{svg,png}, <fig_dir>/graphical_abstract.tiff (600 dpi, LZW)
 
 source(if (file.exists("00_config.R")) "00_config.R" else "scripts/00_config.R")
 

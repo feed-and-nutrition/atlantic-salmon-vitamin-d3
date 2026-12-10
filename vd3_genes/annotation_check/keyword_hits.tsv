@@ -1,0 +1,59 @@
+keyword	gene_id	class	symbol	description	ortholog
+dehydrocholesterol reductase	106562054	protein_coding	LOC106562054	7-dehydrocholesterol reductase	dhcr7.a
+dehydrocholesterol reductase	106584213	protein_coding	dhcr24	24-dehydrocholesterol reductase	
+dehydrocholesterol reductase	106587139	protein_coding	LOC106587139	7-dehydrocholesterol reductase	dhcr7.b
+cytochrome P450 family 2	106573203	protein_coding	cyp2x9	cytochrome P450, family 2, subfamily X, polypeptide 9	
+cytochrome P450 family 2	106574033	protein_coding	cyp2ae1	cytochrome P450, family 2, subfamily AE, polypeptide 1	
+cytochrome P450 family 2	106581857	protein_coding	cyp27a1.1	cytochrome P450, family 27, subfamily A, polypeptide 1.1	cyp27a1.a
+cytochrome P450 family 2	106583685	protein_coding	cyp24a1	cytochrome P450, family 24, subfamily A, polypeptide 1	cyp24a1.b
+cytochrome P450 family 27	106581857	protein_coding	cyp27a1.1	cytochrome P450, family 27, subfamily A, polypeptide 1.1	cyp27a1.a
+cytochrome P450 family 24	106583685	protein_coding	cyp24a1	cytochrome P450, family 24, subfamily A, polypeptide 1	cyp24a1.b
+carbonic anhydrase	106565810	protein_coding	car15	carbonic anhydrase 15	
+carbonic anhydrase	106571618	protein_coding	ca9	carbonic anhydrase IX	
+carbonic anhydrase	106605785	protein_coding	LOC106605785	carbonic anhydrase 14-like	
+carbonic anhydrase	106599582	protein_coding	LOC106599582	carbonic anhydrase-related protein	
+carbonic anhydrase	106599341	protein_coding	LOC106599341	carbonic anhydrase	
+carbonic anhydrase	106600721	protein_coding	LOC106600721	putative carbonic anhydrase 3	
+carbonic anhydrase	106601265	protein_coding	LOC106601265	carbonic anhydrase-related protein 10	
+carbonic anhydrase	123741908	protein_coding	LOC123741908	carbonic anhydrase 4	
+carbonic anhydrase	106603953	protein_coding	ca4a	carbonic anhydrase IV a	
+carbonic anhydrase	106575022	protein_coding	LOC106575022	carbonic anhydrase 14	
+carbonic anhydrase	106607188	protein_coding	LOC106607188	carbonic anhydrase-related protein 10	
+carbonic anhydrase	106612801	protein_coding	LOC106612801	carbonic anhydrase 4	
+carbonic anhydrase	106560932	protein_coding	LOC106560932	carbonic anhydrase 5B, mitochondrial	
+carbonic anhydrase	106561977	protein_coding	LOC106561977	carbonic anhydrase 7	
+carbonic anhydrase	106566382	protein_coding	LOC106566382	carbonic anhydrase 6	
+carbonic anhydrase	106568872	protein_coding	LOC106568872	carbonic anhydrase-related protein	
+carbonic anhydrase	100195268	protein_coding	cahz	carbonic anhydrase	
+carbonic anhydrase	106569487	protein_coding	LOC106569487	carbonic anhydrase 4	
+carbonic anhydrase	106569486	protein_coding	LOC106569486	carbonic anhydrase 4	
+carbonic anhydrase	100195656	protein_coding	cah12	Carbonic anhydrase 12	
+carbonic anhydrase	106569481	protein_coding	LOC106569481	carbonic anhydrase 4-like	
+carbonic anhydrase	106572895	protein_coding	ca6	carbonic anhydrase VI	
+carbonic anhydrase	106573636	protein_coding	LOC106573636	carbonic anhydrase 5B, mitochondrial	
+carbonic anhydrase	106578887	protein_coding	LOC106578887	carbonic anhydrase-related protein 10	
+carbonic anhydrase	106581086	protein_coding	LOC106581086	carbonic anhydrase 4	
+carbonic anhydrase	123729840	protein_coding	ca12	carbonic anhydrase XII	
+carbonic anhydrase	106587277	protein_coding	LOC106587277	carbonic anhydrase 7	
+carbonic anhydrase	106589445	protein_coding	ca10a	carbonic anhydrase Xa	
+carbonic anhydrase	106590208	protein_coding	LOC106590208	carbonic anhydrase 1-like	
+carbonic anhydrase	106584842	protein_coding	LOC106584842	carbonic anhydrase XII	
+24-hydroxylase	106608238	protein_coding	LOC106608238	cholesterol 24-hydroxylase	
+24-hydroxylase	106565076	protein_coding	LOC106565076	1,25-dihydroxyvitamin D(3) 24-hydroxylase, mitochondrial	cyp24a1.a
+24-hydroxylase	106571110	protein_coding	LOC106571110	cholesterol 24-hydroxylase	
+24-hydroxylase	106571109	protein_coding	LOC106571109	cholesterol 24-hydroxylase	
+24-hydroxylase	106571111	protein_coding	LOC106571111	cholesterol 24-hydroxylase	
+25-hydroxyvitamin	106565446	protein_coding	LOC106565446	25-hydroxyvitamin D-1 alpha hydroxylase, mitochondrial	cyp27b1.a
+25-hydroxyvitamin	106583283	protein_coding	LOC106583283	25-hydroxyvitamin D-1 alpha hydroxylase, mitochondrial	cyp27b1.b
+vitamin D	106586122	protein_coding	LOC106586122	vitamin D(3) 25-hydroxylase	
+vitamin D	106561450	pseudogene	LOC106561450	vitamin D(3) 25-hydroxylase-like	
+vitamin D	106562333	protein_coding	LOC106562333	vitamin D 25-hydroxylase	cyp2r1.a
+vitamin D	106564968	pseudogene	LOC106564968	vitamin D(3) 25-hydroxylase-like	
+vitamin D	106565076	protein_coding	LOC106565076	1,25-dihydroxyvitamin D(3) 24-hydroxylase, mitochondrial	cyp24a1.a
+vitamin D	106565233	protein_coding	LOC106565233	vitamin D3 receptor B	vdrb.a
+vitamin D	106565446	protein_coding	LOC106565446	25-hydroxyvitamin D-1 alpha hydroxylase, mitochondrial	cyp27b1.a
+vitamin D	106566896	protein_coding	LOC106566896	vitamin D3 receptor A	vdra.a
+vitamin D	100136412	protein_coding	vdr0	vitamin D receptor	vdra.b
+vitamin D	106583283	protein_coding	LOC106583283	25-hydroxyvitamin D-1 alpha hydroxylase, mitochondrial	cyp27b1.b
+vitamin D	100136371	protein_coding	LOC100136371	vitamin D3 receptor B	vdrb.b
+vitamin D	106587531	protein_coding	LOC106587531	vitamin D 25-hydroxylase	cyp2r1.b

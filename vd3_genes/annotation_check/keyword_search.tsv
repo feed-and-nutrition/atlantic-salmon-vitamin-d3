@@ -1,0 +1,13 @@
+human_gene	keyword	genes	orthologs	ortholog_names
+DHCR7	dehydrocholesterol reductase	3	2	dhcr7.a,dhcr7.b
+GC	D-box binding	0	0	
+CYP2R1	cytochrome P450 family 2	4	2	cyp24a1.b,cyp27a1.a
+CYP27A1	cytochrome P450 family 27	1	1	cyp27a1.a
+CYP27A1	sterol 27-hydroxylase	0	0	
+CYP24A1	cytochrome P450 family 24	1	1	cyp24a1.b
+CYP24A1	carbonic anhydrase	30	0	
+CYP24A1	24-hydroxylase	5	1	cyp24a1.a
+CYP27B1	1-alpha-hydroxylase	0	0	
+CYP27B1	25-hydroxyvitamin	2	2	cyp27b1.a,cyp27b1.b
+VDR	vitamin D	12	9	cyp24a1.a,cyp27b1.a,cyp27b1.b,cyp2r1.a,cyp2r1.b,vdra.a,vdra.b,vdrb.a,vdrb.b
+All	Any keyword	53	13	not matched: cyp27a1.b
